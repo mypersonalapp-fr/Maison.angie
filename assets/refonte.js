@@ -92,18 +92,29 @@
   }
 
   /* Agrandir une photo (galerie et saveurs) */
-  function openLb(im) {
-    var lb = document.createElement('div');
-    lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-label', im.alt);
-    lb.innerHTML = '<img alt=""><button type="button">Fermer</button>';
-    $('img', lb).src = im.src; $('img', lb).alt = im.alt;
-    function close() { lb.remove(); document.removeEventListener('keydown', esc); }
-    function esc(e) { if (e.key === 'Escape') close(); }
-    lb.addEventListener('click', close); document.addEventListener('keydown', esc);
-    document.body.appendChild(lb); $('button', lb).focus();
+  function openLb(list, i) {
+    var lb = document.createElement('div'), n = list.length, x0 = null;
+    lb.className = 'lb'; lb.setAttribute('role', 'dialog');
+    lb.innerHTML = '<img alt="">' + (n > 1 ? '<button type="button" class="lb-n prev" aria-label="Photo précédente">‹</button><button type="button" class="lb-n next" aria-label="Photo suivante">›</button><span class="lb-c"></span>' : '') + '<button type="button" class="lb-x">Fermer</button>';
+    var img = $('img', lb), cnt = $('.lb-c', lb);
+    function show(k) { i = (k + n) % n; img.src = list[i].src; img.alt = list[i].alt; lb.setAttribute('aria-label', list[i].alt); if (cnt) cnt.textContent = (i + 1) + ' / ' + n; }
+    function close() { lb.remove(); document.removeEventListener('keydown', key); }
+    function key(e) { if (e.key === 'Escape') close(); else if (n > 1 && e.key === 'ArrowLeft') show(i - 1); else if (n > 1 && e.key === 'ArrowRight') show(i + 1); }
+    lb.addEventListener('click', function (e) {
+      if (e.target.classList.contains('prev')) show(i - 1);
+      else if (e.target.classList.contains('next')) show(i + 1);
+      else if (e.target !== img) close();
+    });
+    lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', function (e) { if (x0 === null || n < 2) return; var d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 40) { show(i + (d < 0 ? 1 : -1)); lb.dataset.sw = 1; setTimeout(function () { delete lb.dataset.sw; }, 300); } });
+    document.addEventListener('keydown', key);
+    show(i); document.body.appendChild(lb); $('.lb-x', lb).focus();
   }
-  $$('.gallery button').forEach(function (b) { b.addEventListener('click', function () { openLb($('img', b)); }); });
-  $$('.sv-card .ph').forEach(function (ph) { ph.addEventListener('click', function () { openLb($('img', ph)); }); });
+  $$('.gallery').forEach(function (g) {
+    var imgs = $$('img', g);
+    $$('button', g).forEach(function (b, k) { b.addEventListener('click', function () { openLb(imgs, k); }); });
+  });
+  $$('.sv-card .ph').forEach(function (ph) { ph.addEventListener('click', function () { openLb([$('img', ph)], 0); }); });
 
   /* Vidéo : son */
   var sb = $('#soundBtn');
