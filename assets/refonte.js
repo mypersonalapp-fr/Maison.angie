@@ -38,7 +38,7 @@
   var hubBox = $('#hub');
   if (hubBox) {
     var h = (location.hash || '').replace('#', '');
-    tabs(hubBox, ['devis', 'etapes', 'infos'].indexOf(h) >= 0 ? h : 'devis');
+    tabs(hubBox, ['devis', 'etapes', 'infos'].indexOf(h) >= 0 ? h : 'etapes');
     window.addEventListener('hashchange', function () { var k = location.hash.replace('#', ''); if (['devis', 'etapes', 'infos'].indexOf(k) >= 0) tabs(hubBox, k); });
   }
 

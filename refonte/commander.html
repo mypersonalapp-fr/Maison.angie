@@ -45,12 +45,12 @@
   <h1 class="h1 serif" style="margin-bottom:24px">Commander, <em>simplement</em></h1>
   <div class="hub" id="hub" data-tabs>
     <div class="side" role="group" aria-label="Rubriques de commande">
-      <button type="button" data-tab="devis" aria-pressed="true">Devis</button>
-      <button type="button" data-tab="etapes" aria-pressed="false">Étapes</button>
+      <button type="button" data-tab="etapes" aria-pressed="true">Étapes</button>
+      <button type="button" data-tab="devis" aria-pressed="false">Devis</button>
       <button type="button" data-tab="infos" aria-pressed="false">Infos</button>
     </div>
     <div class="main">
-      <div data-panel="devis" class="fade">
+      <div data-panel="devis" class="fade" hidden>
         <form class="form" id="devisForm">
           <p class="hint">Décoration classique incluse, personnalisation en supplément.</p>
           <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
@@ -67,7 +67,7 @@
           <p class="msg" id="devisMsg" role="status" hidden></p>
         </form>
       </div>
-      <div data-panel="etapes" class="fade" hidden><div class="mini"><div><div class="num">1</div><h3>Décrivez votre projet</h3><p>Date, nombre de parts, saveur et thème via le formulaire.</p></div><div><div class="num">2</div><h3>Recevez votre devis</h3><p>Angie vous répond avec une proposition. [Délai à confirmer]</p></div><div><div class="num">3</div><h3>Validez avec l’acompte</h3><p>[Montant de l’acompte à confirmer]</p></div><div><div class="num">4</div><h3>Retrait ou livraison</h3><p>Sur place, ou livraison en Île-de-France.</p></div></div></div>
+      <div data-panel="etapes" class="fade"><div class="mini"><div><div class="num">1</div><h3>Décrivez votre projet</h3><p>Date, nombre de parts, saveur et thème via le formulaire.</p></div><div><div class="num">2</div><h3>Recevez votre devis</h3><p>Angie vous répond avec une proposition. [Délai à confirmer]</p></div><div><div class="num">3</div><h3>Validez avec l’acompte</h3><p>[Montant de l’acompte à confirmer]</p></div><div><div class="num">4</div><h3>Retrait ou livraison</h3><p>Sur place, ou livraison en Île-de-France.</p></div></div></div>
       <div data-panel="infos" class="fade" hidden><div class="mini"><div><h3>Paiement</h3><p>Wero, CB, Visa, espèces.</p></div><div><h3>Acompte</h3><p>[Montant et moment à confirmer par Angie]</p></div><div><h3>Délais</h3><p>[Délai minimum, jours de fermeture, confirmation du devis]</p></div><div><h3>Annulation</h3><p>Possible dans les 24 h. Au-delà, l’acompte versé n’est pas remboursé.</p></div><div><h3>Retrait</h3><p>Sur place. L’adresse est communiquée la veille de la remise.</p></div><div><h3>Livraison</h3><p>En option, en Île-de-France.</p></div></div><div class="faq"><button type="button" class="faq-q" aria-expanded="false"><span>Puis-je personnaliser la décoration ?</span><span>+</span></button><p hidden>La décoration classique est incluse (crème ou coulure, petite touche de couleur). La personnalisation est facturée en supplément.</p><button type="button" class="faq-q" aria-expanded="false"><span>Comment récupérer mon gâteau ?</span><span>+</span></button><p hidden>Retrait sur place, ou livraison en option en Île-de-France.</p><button type="button" class="faq-q" aria-expanded="false"><span>Comment fonctionne l’acompte ?</span><span>+</span></button><p hidden>[Montant et modalités de l’acompte à confirmer par Angie.]</p></div></div>
     </div>
   </div>
@@ -79,6 +79,6 @@
   <a href="https://www.instagram.com/maison.angie" target="_blank" rel="noopener">Instagram</a>
   <span>© 2026 Maison Angie · [Mentions légales]</span>
 </div></footer>
-<script src="../assets/refonte.js?v=7"></script>
+<script src="../assets/refonte.js?v=8"></script>
 </body>
 </html>
