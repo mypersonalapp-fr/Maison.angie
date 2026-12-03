@@ -91,19 +91,19 @@
     if (['layer', 'anniv', 'cupcakes'].indexOf(k) >= 0) tabs(gal, k);
   }
 
-  /* Agrandir une photo */
-  $$('.gallery button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var im = $('img', b), lb = document.createElement('div');
-      lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-label', im.alt);
-      lb.innerHTML = '<img alt=""><button type="button">Fermer</button>';
-      $('img', lb).src = im.src; $('img', lb).alt = im.alt;
-      function close() { lb.remove(); document.removeEventListener('keydown', esc); }
-      function esc(e) { if (e.key === 'Escape') close(); }
-      lb.addEventListener('click', close); document.addEventListener('keydown', esc);
-      document.body.appendChild(lb); $('button', lb).focus();
-    });
-  });
+  /* Agrandir une photo (galerie et saveurs) */
+  function openLb(im) {
+    var lb = document.createElement('div');
+    lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-label', im.alt);
+    lb.innerHTML = '<img alt=""><button type="button">Fermer</button>';
+    $('img', lb).src = im.src; $('img', lb).alt = im.alt;
+    function close() { lb.remove(); document.removeEventListener('keydown', esc); }
+    function esc(e) { if (e.key === 'Escape') close(); }
+    lb.addEventListener('click', close); document.addEventListener('keydown', esc);
+    document.body.appendChild(lb); $('button', lb).focus();
+  }
+  $$('.gallery button').forEach(function (b) { b.addEventListener('click', function () { openLb($('img', b)); }); });
+  $$('.sv-card .ph').forEach(function (ph) { ph.addEventListener('click', function () { openLb($('img', ph)); }); });
 
   /* Vidéo : son */
   var sb = $('#soundBtn');
