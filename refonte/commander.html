@@ -48,13 +48,16 @@
       <button type="button" data-tab="etapes" aria-pressed="true">Étapes</button>
       <button type="button" data-tab="devis" aria-pressed="false">Devis</button>
       <button type="button" data-tab="infos" aria-pressed="false">Infos</button>
+      <button type="button" data-tab="contact" aria-pressed="false">Contact</button>
     </div>
     <div class="main">
       <div data-panel="devis" class="fade" hidden>
         <form class="form" id="devisForm">
           <p class="hint">Décoration classique incluse, personnalisation en supplément.</p>
-          <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
+          <label>Prénom<input type="text" name="prenom" required autocomplete="given-name"></label>
+          <label>Nom<input type="text" name="nom" required autocomplete="family-name"></label>
           <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+          <label>Téléphone<input type="tel" name="telephone" required autocomplete="tel" inputmode="tel"></label>
           <label>Prestation<select name="prestation"><option>Layer cake</option><option>Cupcakes</option><option>Anniversaire enfant</option><option>Anniversaire</option><option>Gender reveal</option><option>Gâteau de mariage</option></select></label>
           <label>Date de l’événement<input type="date" name="date_evenement" required></label>
           <label id="partsL">Parts<select name="parts"><option>10 parts</option><option>12 parts</option><option>16 parts</option><option>20 parts</option><option>30 parts et plus</option></select></label>
@@ -71,6 +74,19 @@
       </div>
       <div data-panel="etapes" class="fade"><div class="mini"><div><div class="num">1</div><h3>Décrivez votre projet</h3><p>Date, nombre de parts, saveur et thème via le formulaire.</p></div><div><div class="num">2</div><h3>Recevez votre devis</h3><p>Angie vous répond avec une proposition. [Délai à confirmer]</p></div><div><div class="num">3</div><h3>Validez avec l’acompte</h3><p>[Montant de l’acompte à confirmer]</p></div><div><div class="num">4</div><h3>Retrait ou livraison</h3><p>Sur place, ou livraison en Île-de-France.</p></div></div></div>
       <div data-panel="infos" class="fade" hidden><div class="mini"><div><h3>Paiement</h3><p>Wero, CB, Visa, espèces.</p></div><div><h3>Acompte</h3><p>[Montant et moment à confirmer par Angie]</p></div><div><h3>Délais</h3><p>[Délai minimum, jours de fermeture, confirmation du devis]</p></div><div><h3>Annulation</h3><p>Possible dans les 24 h. Au-delà, l’acompte versé n’est pas remboursé.</p></div><div><h3>Retrait</h3><p>Sur place. L’adresse est communiquée la veille de la remise.</p></div><div><h3>Livraison</h3><p>En option, en Île-de-France.</p></div></div><div class="faq"><button type="button" class="faq-q" aria-expanded="false"><span>Puis-je personnaliser la décoration ?</span><span>+</span></button><p hidden>La décoration classique est incluse (crème ou coulure, petite touche de couleur). La personnalisation est facturée en supplément.</p><button type="button" class="faq-q" aria-expanded="false"><span>Comment récupérer mon gâteau ?</span><span>+</span></button><p hidden>Retrait sur place, ou livraison en option en Île-de-France.</p><button type="button" class="faq-q" aria-expanded="false"><span>Comment fonctionne l’acompte ?</span><span>+</span></button><p hidden>[Montant et modalités de l’acompte à confirmer par Angie.]</p></div></div>
+      <div data-panel="contact" class="fade" hidden>
+        <form class="form" id="contactForm">
+          <p class="hint">Une question ? Écrivez-nous, Angie vous répond.</p>
+          <label>Prénom<input type="text" name="prenom" required autocomplete="given-name"></label>
+          <label>Nom<input type="text" name="nom" required autocomplete="family-name"></label>
+          <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+          <label>Téléphone<input type="tel" name="telephone" required autocomplete="tel" inputmode="tel"></label>
+          <label class="full">Votre message<textarea name="message" rows="4" required placeholder="Votre question…"></textarea></label>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn">Envoyer</button>
+          <p class="msg" id="contactMsg" role="status" hidden></p>
+        </form>
+      </div>
     </div>
   </div>
  </div>
@@ -81,6 +97,6 @@
   <a href="https://www.instagram.com/maison.angie" target="_blank" rel="noopener">Instagram</a>
   <span>© 2026 Maison Angie · [Mentions légales]</span>
 </div></footer>
-<script src="../assets/refonte.js?v=12"></script>
+<script src="../assets/refonte.js?v=14"></script>
 </body>
 </html>

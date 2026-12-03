@@ -38,8 +38,8 @@
   var hubBox = $('#hub');
   if (hubBox) {
     var h = (location.hash || '').replace('#', '');
-    tabs(hubBox, ['devis', 'etapes', 'infos'].indexOf(h) >= 0 ? h : 'etapes');
-    window.addEventListener('hashchange', function () { var k = location.hash.replace('#', ''); if (['devis', 'etapes', 'infos'].indexOf(k) >= 0) tabs(hubBox, k); });
+    tabs(hubBox, ['devis', 'etapes', 'infos', 'contact'].indexOf(h) >= 0 ? h : 'etapes');
+    window.addEventListener('hashchange', function () { var k = location.hash.replace('#', ''); if (['devis', 'etapes', 'infos', 'contact'].indexOf(k) >= 0) tabs(hubBox, k); });
   }
 
   /* FAQ */
@@ -128,9 +128,29 @@
 
   /* Devis : envoi au service de réception de Maison Angie */
   var ENDPOINT = 'https://maison-angie-api.ashleymubama.workers.dev';
+  function bindForm(f, msg, path, isDevis) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var btn = $('button[type=submit]', f), label = btn.textContent, data = {};
+      new FormData(f).forEach(function (val, key) { if (typeof val === 'string') data[key] = val; });
+      if (isDevis) {
+        if (data.saveur1) data.saveurs = data.saveur1;
+        if (data.prestation === 'Cupcakes' && /^\d+$/.test(data.parts || '')) data.parts = data.parts + ' cupcakes';
+      }
+      btn.disabled = true; btn.textContent = 'Envoi en cours…'; msg.hidden = true;
+      fetch(ENDPOINT + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+        .then(function (r) { return r.json().then(function (j) { return r.ok && j.ok; }); })
+        .then(function (ok) {
+          if (!ok) throw new Error('refus');
+          f.reset(); msg.textContent = isDevis ? 'Merci ! Votre demande est bien envoyée. Angie revient vers vous très vite.' : 'Merci ! Votre message est bien envoyé. Angie vous répond très vite.'; msg.hidden = false;
+        })
+        .catch(function () { msg.textContent = "Une erreur est survenue : votre message n'a pas pu être envoyé. Réessayez dans un instant."; msg.hidden = false; })
+        .then(function () { btn.disabled = false; btn.textContent = label; });
+    });
+  }
   var f = $('#devisForm');
+  var cf = $('#contactForm'); if (cf) bindForm(cf, $('#contactMsg'), '/contact', false);
   if (f) {
-    var msg = $('#devisMsg');
     var pr = $('[name=prestation]', f), pL = $('#partsL'), cL = $('#cupL'), nL = $('#cupN');
     function cup() {
       var on = pr.value === 'Cupcakes', plus = on && $('select', cL).value === 'plus';
@@ -139,21 +159,6 @@
     }
     pr.addEventListener('change', cup); $('select', cL).addEventListener('change', cup); cup();
     window.addEventListener('load', function () { cup(); setTimeout(cup, 150); }); window.addEventListener('pageshow', cup);
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var btn = $('button[type=submit]', f), label = btn.textContent, data = {};
-      new FormData(f).forEach(function (val, key) { if (typeof val === 'string') data[key] = val; });
-      if (data.saveur1) data.saveurs = data.saveur1;
-      if (data.prestation === 'Cupcakes' && /^\d+$/.test(data.parts || '')) data.parts = data.parts + ' cupcakes';
-      btn.disabled = true; btn.textContent = 'Envoi en cours…'; msg.hidden = true;
-      fetch(ENDPOINT + '/devis', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
-        .then(function (r) { return r.json().then(function (j) { return r.ok && j.ok; }); })
-        .then(function (ok) {
-          if (!ok) throw new Error('refus');
-          f.reset(); msg.textContent = 'Merci ! Votre demande est bien envoyée. Angie revient vers vous très vite.'; msg.hidden = false;
-        })
-        .catch(function () { msg.textContent = "Une erreur est survenue : votre demande n'a pas pu être envoyée. Réessayez dans un instant."; msg.hidden = false; })
-        .then(function () { btn.disabled = false; btn.textContent = label; });
-    });
+    bindForm(f, $('#devisMsg'), '/devis', true);
   }
 })();
