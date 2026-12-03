@@ -138,6 +138,7 @@
       $('select', pL).disabled = on; $('select', cL).disabled = !on; $('input', nL).disabled = !plus;
     }
     pr.addEventListener('change', cup); $('select', cL).addEventListener('change', cup); cup();
+    window.addEventListener('load', function () { cup(); setTimeout(cup, 150); }); window.addEventListener('pageshow', cup);
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var btn = $('button[type=submit]', f), label = btn.textContent, data = {};
