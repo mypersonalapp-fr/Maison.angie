@@ -58,7 +58,8 @@
           <label>Prestation<select name="prestation"><option>Layer cake</option><option>Cupcakes</option><option>Anniversaire enfant</option><option>Anniversaire</option><option>Gender reveal</option><option>Gâteau de mariage</option></select></label>
           <label>Date de l’événement<input type="date" name="date_evenement" required></label>
           <label id="partsL">Parts<select name="parts"><option>10 parts</option><option>12 parts</option><option>16 parts</option><option>20 parts</option><option>30 parts et plus</option></select></label>
-          <label id="cupL" hidden>Nombre de cupcakes (pair, min. 6)<input type="number" name="parts" value="6" min="6" step="2" inputmode="numeric" disabled></label>
+          <label id="cupL" hidden>Boîte de cupcakes<select name="parts" disabled><option>Boîte de 6</option><option>Boîte de 12</option><option>Boîte de 18</option><option value="plus">Plus de 18 (nombre pair)</option></select></label>
+          <label id="cupN" hidden>Nombre de cupcakes (pair)<input type="number" name="parts" value="20" min="20" step="2" inputmode="numeric" disabled></label>
           <label>Saveur<select name="saveur1"><option value="">Choisir une saveur</option><option>Vanille</option><option>Chocolat</option><option>Caramel salé</option><option>Exotique (Mangue &amp; Passion)</option><option>Fraise</option><option>Framboise</option><option>Pistache &amp; Framboise</option><option>Spéculoos</option><option>Cacao &amp; Cacahuète</option><option>Espresso</option><option value="Autre">Autre saveur / Autre demande</option></select></label>
           <label class="full">Retrait ou livraison<select name="livraison"><option>Non, retrait sur place</option><option>Oui, livraison (supplément)</option></select></label>
           <label class="full">Votre thème<textarea name="theme" rows="2" required placeholder="Thème, couleurs, inspirations, budget…"></textarea></label>
@@ -80,6 +81,6 @@
   <a href="https://www.instagram.com/maison.angie" target="_blank" rel="noopener">Instagram</a>
   <span>© 2026 Maison Angie · [Mentions légales]</span>
 </div></footer>
-<script src="assets/refonte.js?v=9"></script>
+<script src="assets/refonte.js?v=10"></script>
 </body>
 </html>
