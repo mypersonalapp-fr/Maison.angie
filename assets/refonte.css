@@ -83,18 +83,21 @@ em{font-style:italic}
 .lb button{position:absolute;top:16px;right:16px;min-height:48px;padding:0 20px;border-radius:999px;border:0;background:#FDFCFB;color:#3B2F2A;font-weight:600}
 
 /* saveurs */
-.sv{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
-.sv-card{flex:1 1 320px;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:16px}
-.sv-card img{width:auto;max-width:100%;height:auto;max-height:300px;margin:0 auto;object-fit:contain;border-radius:16px}
+.sv{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.sv-card{flex:1 1 320px;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:14px;display:flex;flex-direction:row;align-items:center;gap:16px}
+.sv-txt{min-width:0}
+.sv-card img{flex:0 0 auto;width:96px;height:auto;max-height:170px;object-fit:contain;border-radius:12px}
 .sv-card .from{margin:0;font-size:14px;color:var(--muted)}
-.sv-card .big{margin:0;font-family:'Fraunces',Georgia,serif;font-size:48px;line-height:1}
-.sv-card .big small{font-size:18px;color:var(--muted)}
+.sv-card .big{margin:2px 0 6px;font-family:'Fraunces',Georgia,serif;font-size:38px;line-height:1}
+.sv-card .big small{font-size:15px;color:var(--muted)}
 .sv-card .note{margin:0;color:var(--muted);font-size:14px}
-.fl-list{flex:1 1 320px;min-width:0;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
-.fl-list li{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:18px 22px;border:1px solid var(--line);border-radius:20px}
-.fl-list b{display:block;font-weight:600}
-.fl-list span{display:block;font-size:14px;color:var(--muted)}
-.fl-list i{font-style:normal;font-weight:600;white-space:nowrap;color:var(--accent)}
+.fl-list{flex:1 1 320px;min-width:0;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.fl-list li{border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.fl-b{width:100%;min-height:52px;display:flex;align-items:center;gap:12px;padding:8px 16px;background:transparent;border:0;text-align:left;font-weight:600}
+.fl-b .n{flex:1;min-width:0}
+.fl-b i{font-style:normal;font-weight:600;white-space:nowrap;color:var(--accent)}
+.fl-b .chev{font-size:20px;color:var(--accent);width:16px;text-align:center}
+.fl-d{margin:0;padding:0 16px 14px;font-size:14px;color:var(--muted)}
 
 /* atelier */
 .about{display:flex;flex-wrap:wrap;align-items:center;gap:28px;padding:40px 28px 72px}

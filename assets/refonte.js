@@ -52,6 +52,16 @@
     });
   });
 
+  /* Saveurs : un clic déroule la description */
+  $$('.fl-b').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var d = b.nextElementSibling, open = d.hidden;
+      d.hidden = !open; b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      $('.chev', b).textContent = open ? '−' : '+';
+      if (open) { d.classList.remove('fade'); void d.offsetWidth; d.classList.add('fade'); }
+    });
+  });
+
   /* Défilé de la collection */
   var car = $('#carousel');
   if (car) {
