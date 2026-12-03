@@ -52,13 +52,16 @@
     });
   });
 
-  /* Saveurs : un clic déroule la description */
-  $$('.fl-b').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var d = b.nextElementSibling, open = d.hidden;
-      d.hidden = !open; b.setAttribute('aria-expanded', open ? 'true' : 'false');
-      $('.chev', b).textContent = open ? '−' : '+';
-      if (open) { d.classList.remove('fade'); void d.offsetWidth; d.classList.add('fade'); }
+  /* Saveurs : la liste déroulante change la photo, le prix et la description */
+  $$('.sv-sel').forEach(function (sel) {
+    sel.addEventListener('change', function () {
+      var o = sel.options[sel.selectedIndex], card = sel.closest('.sv-card'), im = $('img', card);
+      card.classList.add('swap');
+      setTimeout(function () {
+        im.src = o.dataset.img; im.alt = o.dataset.alt;
+        $('.p', card).textContent = o.dataset.price; $('.d', card).textContent = o.dataset.desc;
+        card.classList.remove('swap');
+      }, 250);
     });
   });
 
