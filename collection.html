@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr" data-theme="creme">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collection · Maison Angie</title>
+<meta name="description" content="Layer cakes, gâteaux d’anniversaire et cupcakes sur mesure : découvrez les créations de Maison Angie.">
+<meta name="theme-color" content="#FDFCFB">
+<meta property="og:title" content="Collection · Maison Angie">
+<meta property="og:description" content="Layer cakes, gâteaux d’anniversaire et cupcakes sur mesure : découvrez les créations de Maison Angie.">
+<meta property="og:image" content="https://mypersonalapp-fr.github.io/Maison.angie/assets/layer-speculoos.jpg">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/refonte.css">
+</head>
+<body>
+<div class="themebar" role="group" aria-label="Ambiance">
+  <span>Ambiance</span>
+  <button type="button" data-t="creme" aria-pressed="true">Crème</button>
+  <button type="button" data-t="jour" aria-pressed="false">Jour</button>
+  <button type="button" data-t="douceur" aria-pressed="false">Douceur</button>
+  <button type="button" data-t="nuit" aria-pressed="false">Nuit</button>
+</div>
+<div class="navwrap">
+  <nav class="nav" aria-label="Menu principal">
+    <div class="nav-top">
+      <a class="logo serif" href="index.html">Maison <em>Angie</em></a>
+      <button type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">Menu</button>
+    </div>
+    <div class="menu fade" id="menuPanel" hidden>
+        <a href="collection.html" aria-current="page">Collection</a>
+        <a href="saveurs.html">Saveurs</a>
+        <a href="atelier.html">L’atelier</a>
+        <a href="commander.html">Commander</a>
+        <a class="cta" href="commander.html#devis">Demander un devis</a>
+    </div>
+  </nav>
+</div>
+<main>
+<section class="wrap" style="padding-top:48px;padding-bottom:64px" id="galerie" data-tabs>
+  <p class="eyebrow">Rubrique</p>
+  <h1 class="h1 serif">La <em>collection</em></h1>
+  <p class="lead" style="font-size:16px;margin-bottom:28px">Choisissez une famille pour voir les créations.</p>
+  <div class="tabs"><button type="button" class="tab" data-tab="layer" aria-pressed="true">Layer cake</button><button type="button" class="tab" data-tab="anniv" aria-pressed="false">Anniversaires</button><button type="button" class="tab" data-tab="cupcakes" aria-pressed="false">Cupcakes</button></div>
+  <div class="gallery fade" data-panel="layer"><button type="button" aria-label="Agrandir : Layer cake spéculoos"><img src="assets/layer-speculoos.jpg" alt="Layer cake spéculoos" loading="lazy"></button><button type="button" aria-label="Agrandir : Layer cake aux fraises"><img src="assets/layer-fraises.jpg" alt="Layer cake aux fraises" loading="lazy"></button><button type="button" aria-label="Agrandir : Layer cake Oreo"><img src="assets/layer-oreo.jpg" alt="Layer cake Oreo" loading="lazy"></button><button type="button" aria-label="Agrandir : Layer cake noir et blanc"><img src="assets/layer-noir-blanc.jpg" alt="Layer cake noir et blanc" loading="lazy"></button><button type="button" aria-label="Agrandir : Layer cake chocolat"><img src="assets/col/choco-whole.jpg" alt="Layer cake chocolat" loading="lazy"></button><button type="button" aria-label="Agrandir : Layer cake exotique"><img src="assets/col/exo-whole.jpg" alt="Layer cake exotique" loading="lazy"></button></div>
+    <div class="gallery fade" data-panel="anniv" hidden><button type="button" aria-label="Agrandir : Gâteau d’anniversaire"><img src="assets/anniversaire.jpg" alt="Gâteau d’anniversaire" loading="lazy"></button><button type="button" aria-label="Agrandir : Gâteau licorne"><img src="assets/anniv-licorne.jpg" alt="Gâteau licorne" loading="lazy"></button><button type="button" aria-label="Agrandir : Gâteau super-héros"><img src="assets/anniv-superheros.jpg" alt="Gâteau super-héros" loading="lazy"></button><button type="button" aria-label="Agrandir : Gâteau dinosaure"><img src="assets/col/anniv-dino.jpg" alt="Gâteau dinosaure" loading="lazy"></button><button type="button" aria-label="Agrandir : Gâteau arc-en-ciel"><img src="assets/col/anniv-rainbow.jpg" alt="Gâteau arc-en-ciel" loading="lazy"></button><button type="button" aria-label="Agrandir : Gâteau safari"><img src="assets/col/anniv-safari.jpg" alt="Gâteau safari" loading="lazy"></button></div>
+    <div class="gallery fade" data-panel="cupcakes" hidden><button type="button" aria-label="Agrandir : Cupcakes"><img src="assets/cupcakes.jpg" alt="Cupcakes" loading="lazy"></button><button type="button" aria-label="Agrandir : Cupcakes pastel"><img src="assets/cupcakes-pastel.jpg" alt="Cupcakes pastel" loading="lazy"></button><button type="button" aria-label="Agrandir : Cupcakes Oreo et Kinder"><img src="assets/cupcakes-oreo-kinder.jpg" alt="Cupcakes Oreo et Kinder" loading="lazy"></button><button type="button" aria-label="Agrandir : Cupcake Oreo"><img src="assets/col/cup-oreo.jpg" alt="Cupcake Oreo" loading="lazy"></button><button type="button" aria-label="Agrandir : Coffret de cupcakes à la fraise"><img src="assets/col/cup-fraise-box.jpg" alt="Coffret de cupcakes à la fraise" loading="lazy"></button><button type="button" aria-label="Agrandir : Cupcake fraise et pistache"><img src="assets/col/cup-fp-photo.jpg" alt="Cupcake fraise et pistache" loading="lazy"></button></div>
+    <div style="margin-top:32px"><a class="btn" href="commander.html#devis">Une idée précise ? Demander un devis</a></div>
+</section>
+</main>
+<footer class="site"><div class="in">
+  <a class="logo serif" href="index.html">Maison <em>Angie</em></a>
+  <a href="https://www.instagram.com/maison.angie" target="_blank" rel="noopener">Instagram</a>
+  <span>© 2026 Maison Angie · [Mentions légales]</span>
+</div></footer>
+<script src="assets/refonte.js"></script>
+</body>
+</html>

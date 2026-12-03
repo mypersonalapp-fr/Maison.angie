@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr" data-theme="creme">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L’atelier · Maison Angie</title>
+<meta name="description" content="Rencontrez Angie et découvrez les coulisses de Maison Angie.">
+<meta name="theme-color" content="#FDFCFB">
+<meta property="og:title" content="L’atelier · Maison Angie">
+<meta property="og:description" content="Rencontrez Angie et découvrez les coulisses de Maison Angie.">
+<meta property="og:image" content="https://mypersonalapp-fr.github.io/Maison.angie/assets/layer-speculoos.jpg">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/refonte.css">
+</head>
+<body>
+<div class="themebar" role="group" aria-label="Ambiance">
+  <span>Ambiance</span>
+  <button type="button" data-t="creme" aria-pressed="true">Crème</button>
+  <button type="button" data-t="jour" aria-pressed="false">Jour</button>
+  <button type="button" data-t="douceur" aria-pressed="false">Douceur</button>
+  <button type="button" data-t="nuit" aria-pressed="false">Nuit</button>
+</div>
+<div class="navwrap">
+  <nav class="nav" aria-label="Menu principal">
+    <div class="nav-top">
+      <a class="logo serif" href="index.html">Maison <em>Angie</em></a>
+      <button type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">Menu</button>
+    </div>
+    <div class="menu fade" id="menuPanel" hidden>
+        <a href="collection.html">Collection</a>
+        <a href="saveurs.html">Saveurs</a>
+        <a href="atelier.html" aria-current="page">L’atelier</a>
+        <a href="commander.html">Commander</a>
+        <a class="cta" href="commander.html#devis">Demander un devis</a>
+    </div>
+  </nav>
+</div>
+<main>
+<section class="wrap about">
+  <div class="video"><video autoplay muted loop playsinline preload="metadata" poster="assets/coulisses-poster.jpg" src="assets/coulisses.mp4" aria-label="Vidéo : le geste en mouvement"></video><button type="button" id="soundBtn" aria-pressed="false">Activer le son</button></div>
+  <div class="about-txt">
+    <p class="eyebrow">L’atelier</p>
+    <h1 class="h1 serif">Bonjour, moi c’est <em>Angie.</em></h1>
+    <p class="lead" style="margin-bottom:24px">Je suis une passionnée de pâtisserie depuis [… à compléter : depuis quand, ton parcours, ce qui te distingue].</p>
+    <p class="serif" style="font-size:22px;margin:0 0 24px"><em>Bake With Love</em></p>
+    <a class="btn" href="commander.html#devis">Imaginer votre gâteau</a>
+  </div>
+</section>
+</main>
+<footer class="site"><div class="in">
+  <a class="logo serif" href="index.html">Maison <em>Angie</em></a>
+  <a href="https://www.instagram.com/maison.angie" target="_blank" rel="noopener">Instagram</a>
+  <span>© 2026 Maison Angie · [Mentions légales]</span>
+</div></footer>
+<script src="assets/refonte.js"></script>
+</body>
+</html>
