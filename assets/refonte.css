@@ -2,7 +2,8 @@
 :root{--bg:#FDFCFB;--panel:#F7F0E9;--ink:#3B2F2A;--muted:#65564D;--line:#E8DDD2;--accent:#A55F36;--btn-bg:#3B2F2A;--btn-fg:#FDFCFB;--shadow:rgba(59,47,42,.10)}
 html[data-theme="jour"]{--bg:#FFFFFF;--panel:#FBF6F1;--ink:#2F2622;--muted:#625349;--line:#EEE5DC}
 html[data-theme="douceur"]{--bg:#FBF3EE;--panel:#F5E6DC;--ink:#4A352D;--muted:#664F45;--line:#EBD6C8;--accent:#93502F;--btn-bg:#4A352D;--btn-fg:#FBF3EE}
-html[data-theme="nuit"]{--bg:#3A302B;--panel:#463B35;--ink:#FBF4EC;--muted:#DCCDBF;--line:#5E4F46;--accent:#F0B98F;--btn-bg:#FBF4EC;--btn-fg:#3A302B;--shadow:rgba(0,0,0,.25)}
+html[data-theme="nuit"] .nav,html[data-theme="nuit"] .sv-card,html[data-theme="nuit"] .case,html[data-theme="nuit"] .main,html[data-theme="nuit"] .slot,html[data-theme="nuit"] .gallery button{border-width:1.5px}
+html[data-theme="nuit"]{--bg:#3A302B;--panel:#463B35;--ink:#FBF4EC;--muted:#DCCDBF;--line:#C9B3A0;--accent:#F0B98F;--btn-bg:#FBF4EC;--btn-fg:#3A302B;--shadow:rgba(0,0,0,.25)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 'DM Sans',system-ui,sans-serif;overflow-x:clip;transition:background-color .4s ease,color .4s ease}
