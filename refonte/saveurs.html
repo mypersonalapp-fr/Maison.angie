@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../assets/refonte.css?v=2">
+<link rel="stylesheet" href="../assets/refonte.css?v=3">
 </head>
 <body>
 <div class="themebar" role="group" aria-label="Ambiance">
@@ -45,16 +45,16 @@
   <p class="lead" style="font-size:16px;margin-bottom:28px">Prix indiqués à partir de, selon la création.</p>
   <div class="tabs"><button type="button" class="tab" data-tab="classiques" aria-pressed="true">Les classiques</button><button type="button" class="tab" data-tab="fruitees" aria-pressed="false">Les fruitées</button><button type="button" class="tab" data-tab="gourmandes" aria-pressed="false">Les gourmandes</button></div>
   <div class="sv fade" data-panel="classiques">
-    <div class="sv-card"><img src="../assets/int-choco.jpg" alt="Intérieur d’un gâteau chocolat, caramel et cacahuète" loading="lazy"><p class="from">À partir de</p><p class="big serif">4 €<small> la part</small></p><p class="note">Les classiques qu’on aime retrouver.</p></div>
-    <ul class="fl-list"><li><div><b>Vanille</b><span>Génoise vanille · Crème vanille</span></div><i>4,50 €</i></li><li><div><b>Chocolat</b><span>Génoise chocolat · Crème chocolat</span></div><i>4 €</i></li><li><div><b>Caramel salé</b><span>Génoise vanille · Crème vanille · Caramel au beurre salé</span></div><i>4,50 €</i></li></ul>
+    <div class="sv-card"><img src="../assets/int-choco.jpg" alt="Intérieur d’un gâteau chocolat, caramel et cacahuète" loading="lazy"><div class="sv-txt"><p class="from">À partir de</p><p class="big serif">4 €<small> la part</small></p><p class="note">Les classiques qu’on aime retrouver.</p></div></div>
+    <ul class="fl-list"><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Vanille</span><i>4,50 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Génoise vanille · Crème vanille</p></li><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Chocolat</span><i>4 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Génoise chocolat · Crème chocolat</p></li><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Caramel salé</span><i>4,50 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Génoise vanille · Crème vanille · Caramel au beurre salé</p></li></ul>
   </div>
   <div class="sv fade" data-panel="fruitees" hidden>
-    <div class="sv-card"><img src="../assets/int-mangue.jpg" alt="Intérieur d’un layer cake mangue passion" loading="lazy"><p class="from">À partir de</p><p class="big serif">6,50 €<small> la part</small></p><p class="note">En saison, fruits frais. Hors saison, confit de fruits, parfois associé à des fruits frais. La garniture est confirmée avec vous au moment du devis. [À confirmer par Angie]</p></div>
-    <ul class="fl-list"><li><div><b>Exotique (Mangue &amp; Passion)</b><span>Crème vanillée, confit mangue-passion, fruits frais et noix de coco râpée.</span></div><i>6,50 €</i></li><li><div><b>Fraise</b><span>Crème vanillée, confit de fraise et fruits frais.</span></div><i>6,50 €</i></li><li><div><b>Framboise</b><span>Crème vanillée, confit de framboise et fruits frais.</span></div><i>6,50 €</i></li><li><div><b>Pistache &amp; Framboise</b><span>Crème à la pistache, insert framboise et fruits frais.</span></div><i>6,50 €</i></li></ul>
+    <div class="sv-card"><img src="../assets/int-mangue.jpg" alt="Intérieur d’un layer cake mangue passion" loading="lazy"><div class="sv-txt"><p class="from">À partir de</p><p class="big serif">6,50 €<small> la part</small></p><p class="note">En saison, fruits frais. Hors saison, confit de fruits, parfois associé à des fruits frais. La garniture est confirmée avec vous au moment du devis. [À confirmer par Angie]</p></div></div>
+    <ul class="fl-list"><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Exotique (Mangue &amp; Passion)</span><i>6,50 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Crème vanillée, confit mangue-passion, fruits frais et noix de coco râpée.</p></li><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Fraise</span><i>6,50 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Crème vanillée, confit de fraise et fruits frais.</p></li><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Framboise</span><i>6,50 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Crème vanillée, confit de framboise et fruits frais.</p></li><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Pistache &amp; Framboise</span><i>6,50 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Crème à la pistache, insert framboise et fruits frais.</p></li></ul>
   </div>
   <div class="sv fade" data-panel="gourmandes" hidden>
-    <div class="sv-card"><img src="../assets/layer-speculoos.jpg" alt="Layer cake spéculoos" loading="lazy"><p class="from">À partir de</p><p class="big serif">5 €<small> la part</small></p><p class="note">Pour finir en douceur.</p></div>
-    <ul class="fl-list"><li><div><b>Spéculoos</b><span>Crème spéculoos et éclats de biscuits.</span></div><i>5 €</i></li><li><div><b>Cacao &amp; Cacahuète</b><span>Crème au chocolat, crème vanillée et insert caramel beurre salé.</span></div><i>5,50 €</i></li><li><div><b>Espresso</b><span>Crème vanillée et café.</span></div><i>5 €</i></li></ul>
+    <div class="sv-card"><img src="../assets/layer-speculoos.jpg" alt="Layer cake spéculoos" loading="lazy"><div class="sv-txt"><p class="from">À partir de</p><p class="big serif">5 €<small> la part</small></p><p class="note">Pour finir en douceur.</p></div></div>
+    <ul class="fl-list"><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Spéculoos</span><i>5 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Crème spéculoos et éclats de biscuits.</p></li><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Cacao &amp; Cacahuète</span><i>5,50 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Crème au chocolat, crème vanillée et insert caramel beurre salé.</p></li><li><button type="button" class="fl-b" aria-expanded="false"><span class="n">Espresso</span><i>5 €</i><span class="chev">+</span></button><p class="fl-d" hidden>Crème vanillée et café.</p></li></ul>
   </div>
   </section>
 <section class="wrap" style="padding-bottom:72px"><p class="lead" style="font-size:16px;margin-bottom:20px">Décoration classique incluse (crème ou coulure, petite touche de couleur). Personnalisation en supplément.</p><a class="btn" href="commander.html#devis">Demander un devis</a></section>
@@ -64,6 +64,6 @@
   <a href="https://www.instagram.com/maison.angie" target="_blank" rel="noopener">Instagram</a>
   <span>© 2026 Maison Angie · [Mentions légales]</span>
 </div></footer>
-<script src="../assets/refonte.js?v=2"></script>
+<script src="../assets/refonte.js?v=3"></script>
 </body>
 </html>
