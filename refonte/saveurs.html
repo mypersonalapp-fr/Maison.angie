@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr" data-theme="creme">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saveurs · Maison Angie</title>
+<meta name="description" content="Les saveurs de Maison Angie : classiques, fruitées et gourmandes, avec les prix à la part.">
+<meta name="theme-color" content="#FDFCFB">
+<meta property="og:title" content="Saveurs · Maison Angie">
+<meta property="og:description" content="Les saveurs de Maison Angie : classiques, fruitées et gourmandes, avec les prix à la part.">
+<meta property="og:image" content="https://mypersonalapp-fr.github.io/Maison.angie/assets/layer-speculoos.jpg">
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/refonte.css">
+</head>
+<body>
+<div class="themebar" role="group" aria-label="Ambiance">
+  <span>Ambiance</span>
+  <button type="button" data-t="creme" aria-pressed="true">Crème</button>
+  <button type="button" data-t="jour" aria-pressed="false">Jour</button>
+  <button type="button" data-t="douceur" aria-pressed="false">Douceur</button>
+  <button type="button" data-t="nuit" aria-pressed="false">Nuit</button>
+</div>
+<div class="navwrap">
+  <nav class="nav" aria-label="Menu principal">
+    <div class="nav-top">
+      <a class="logo serif" href="index.html">Maison <em>Angie</em></a>
+      <button type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">Menu</button>
+    </div>
+    <div class="menu fade" id="menuPanel" hidden>
+        <a href="collection.html">Collection</a>
+        <a href="saveurs.html" aria-current="page">Saveurs</a>
+        <a href="atelier.html">L’atelier</a>
+        <a href="commander.html">Commander</a>
+        <a class="cta" href="commander.html#devis">Demander un devis</a>
+    </div>
+  </nav>
+</div>
+<main>
+<section class="wrap" style="padding-top:48px;padding-bottom:56px" data-tabs>
+  <p class="eyebrow">Rubrique</p>
+  <h1 class="h1 serif">La carte des <em>saveurs</em></h1>
+  <p class="lead" style="font-size:16px;margin-bottom:28px">Prix indiqués à partir de, selon la création.</p>
+  <div class="tabs"><button type="button" class="tab" data-tab="classiques" aria-pressed="true">Les classiques</button><button type="button" class="tab" data-tab="fruitees" aria-pressed="false">Les fruitées</button><button type="button" class="tab" data-tab="gourmandes" aria-pressed="false">Les gourmandes</button></div>
+  <div class="sv fade" data-panel="classiques">
+    <div class="sv-card"><img src="../assets/int-choco.jpg" alt="Intérieur d’un gâteau chocolat, caramel et cacahuète" loading="lazy"><p class="from">À partir de</p><p class="big serif">4 €<small> la part</small></p><p class="note">Les classiques qu’on aime retrouver.</p></div>
+    <ul class="fl-list"><li><div><b>Vanille</b><span>Génoise vanille · Crème vanille</span></div><i>4,50 €</i></li><li><div><b>Chocolat</b><span>Génoise chocolat · Crème chocolat</span></div><i>4 €</i></li><li><div><b>Caramel salé</b><span>Génoise vanille · Crème vanille · Caramel au beurre salé</span></div><i>4,50 €</i></li></ul>
+  </div>
+  <div class="sv fade" data-panel="fruitees" hidden>
+    <div class="sv-card"><img src="../assets/int-mangue.jpg" alt="Intérieur d’un layer cake mangue passion" loading="lazy"><p class="from">À partir de</p><p class="big serif">6,50 €<small> la part</small></p><p class="note">En saison, fruits frais. Hors saison, confit de fruits, parfois associé à des fruits frais. La garniture est confirmée avec vous au moment du devis. [À confirmer par Angie]</p></div>
+    <ul class="fl-list"><li><div><b>Exotique (Mangue &amp; Passion)</b><span>Crème vanillée, confit mangue-passion, fruits frais et noix de coco râpée.</span></div><i>6,50 €</i></li><li><div><b>Fraise</b><span>Crème vanillée, confit de fraise et fruits frais.</span></div><i>6,50 €</i></li><li><div><b>Framboise</b><span>Crème vanillée, confit de framboise et fruits frais.</span></div><i>6,50 €</i></li><li><div><b>Pistache &amp; Framboise</b><span>Crème à la pistache, insert framboise et fruits frais.</span></div><i>6,50 €</i></li></ul>
+  </div>
+  <div class="sv fade" data-panel="gourmandes" hidden>
+    <div class="sv-card"><img src="../assets/layer-speculoos.jpg" alt="Layer cake spéculoos" loading="lazy"><p class="from">À partir de</p><p class="big serif">5 €<small> la part</small></p><p class="note">Pour finir en douceur.</p></div>
+    <ul class="fl-list"><li><div><b>Spéculoos</b><span>Crème spéculoos et éclats de biscuits.</span></div><i>5 €</i></li><li><div><b>Cacao &amp; Cacahuète</b><span>Crème au chocolat, crème vanillée et insert caramel beurre salé.</span></div><i>5,50 €</i></li><li><div><b>Espresso</b><span>Crème vanillée et café.</span></div><i>5 €</i></li></ul>
+  </div>
+  </section>
+<section class="wrap" style="padding-bottom:72px"><p class="lead" style="font-size:16px;margin-bottom:20px">Décoration classique incluse (crème ou coulure, petite touche de couleur). Personnalisation en supplément.</p><a class="btn" href="commander.html#devis">Demander un devis</a></section>
+</main>
+<footer class="site"><div class="in">
+  <a class="logo serif" href="index.html">Maison <em>Angie</em></a>
+  <a href="https://www.instagram.com/maison.angie" target="_blank" rel="noopener">Instagram</a>
+  <span>© 2026 Maison Angie · [Mentions légales]</span>
+</div></footer>
+<script src="../assets/refonte.js"></script>
+</body>
+</html>

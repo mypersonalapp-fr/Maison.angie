@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr" data-theme="creme">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Angie · Gâteaux, art, célébration</title>
+<meta name="description" content="Maison Angie : gâteaux sur mesure, layer cakes, cupcakes et gâteaux de célébration. Demandez votre devis en ligne.">
+<meta name="theme-color" content="#FDFCFB">
+<meta property="og:title" content="Maison Angie · Gâteaux, art, célébration">
+<meta property="og:description" content="Maison Angie : gâteaux sur mesure, layer cakes, cupcakes et gâteaux de célébration. Demandez votre devis en ligne.">
+<meta property="og:image" content="https://mypersonalapp-fr.github.io/Maison.angie/assets/layer-speculoos.jpg">
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/refonte.css">
+</head>
+<body>
+<div class="themebar" role="group" aria-label="Ambiance">
+  <span>Ambiance</span>
+  <button type="button" data-t="creme" aria-pressed="true">Crème</button>
+  <button type="button" data-t="jour" aria-pressed="false">Jour</button>
+  <button type="button" data-t="douceur" aria-pressed="false">Douceur</button>
+  <button type="button" data-t="nuit" aria-pressed="false">Nuit</button>
+</div>
+<div class="navwrap">
+  <nav class="nav" aria-label="Menu principal">
+    <div class="nav-top">
+      <a class="logo serif" href="index.html">Maison <em>Angie</em></a>
+      <button type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">Menu</button>
+    </div>
+    <div class="menu fade" id="menuPanel" hidden>
+        <a href="collection.html">Collection</a>
+        <a href="saveurs.html">Saveurs</a>
+        <a href="atelier.html">L’atelier</a>
+        <a href="commander.html">Commander</a>
+        <a class="cta" href="commander.html#devis">Demander un devis</a>
+    </div>
+  </nav>
+</div>
+<main>
+<section class="hero">
+  <p class="eyebrow">Cake design sur mesure</p>
+  <h1 class="serif">Le gâteau qui rend votre fête <em>inoubliable.</em></h1>
+  <p class="lead">L’art du gâteau, pour tous vos événements. Choisissez vos saveurs, racontez-nous votre thème, Angie crée la pièce.</p>
+  <div class="row"><a class="btn" href="commander.html#devis">Demander un devis</a><a class="btn line" href="collection.html">Voir la collection</a></div>
+  <div class="ticks"><span>● Sur mesure</span><span>● Retrait sur place</span><span>● Livraison en Île-de-France</span></div>
+</section>
+<section class="band sec">
+  <div class="wrap">
+    <div class="sechead"><h2 class="serif">La <em>collection</em></h2><a class="link" href="commander.html#devis">Une idée précise ? Parlons-en →</a></div>
+    <div class="carousel" id="carousel">
+      <div class="stage">
+      <button type="button" class="slot" data-name="Layer cake" data-cat="layer" aria-label="Layer cake"><img src="../assets/layer-speculoos.jpg" alt="Layer cake spéculoos" loading="eager"></button>
+      <button type="button" class="slot" data-name="Anniversaires" data-cat="anniv" aria-label="Anniversaires"><img src="../assets/anniversaire.jpg" alt="Gâteau d’anniversaire" loading="lazy"></button>
+      <button type="button" class="slot" data-name="Cupcakes" data-cat="cupcakes" aria-label="Cupcakes"><img src="../assets/cupcakes.jpg" alt="Cupcakes" loading="lazy"></button>
+      </div>
+      <div class="cbar">
+        <button type="button" class="round" id="prev" aria-label="Précédent">←</button>
+        <div class="cname"><h3 class="serif" id="cname">Layer cake</h3><a class="link" id="clink" href="collection.html">Voir les créations →</a></div>
+        <button type="button" class="round" id="next" aria-label="Suivant">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="wrap" style="padding-top:64px;padding-bottom:72px">
+  <div class="cases">
+    <a class="case" href="saveurs.html"><h3 class="serif">Les saveurs</h3><p>Classiques, fruitées, gourmandes.</p></a>
+    <a class="case" href="atelier.html"><h3 class="serif">L’atelier</h3><p>Rencontrer Angie, voir les coulisses.</p></a>
+    <a class="case" href="commander.html"><h3 class="serif">Commander</h3><p>Devis, étapes, infos pratiques.</p></a>
+  </div>
+</section>
+</main>
+<footer class="site"><div class="in">
+  <a class="logo serif" href="index.html">Maison <em>Angie</em></a>
+  <a href="https://www.instagram.com/maison.angie" target="_blank" rel="noopener">Instagram</a>
+  <span>© 2026 Maison Angie · [Mentions légales]</span>
+</div></footer>
+<script src="../assets/refonte.js"></script>
+</body>
+</html>
