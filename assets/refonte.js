@@ -131,11 +131,15 @@
   var f = $('#devisForm');
   if (f) {
     var msg = $('#devisMsg');
+    var pr = $('[name=prestation]', f), pL = $('#partsL'), cL = $('#cupL');
+    function cup() { var on = pr.value === 'Cupcakes'; pL.hidden = on; cL.hidden = !on; $('select', pL).disabled = on; $('input', cL).disabled = !on; }
+    pr.addEventListener('change', cup); cup();
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var btn = $('button[type=submit]', f), label = btn.textContent, data = {};
       new FormData(f).forEach(function (val, key) { if (typeof val === 'string') data[key] = val; });
       if (data.saveur1) data.saveurs = data.saveur1;
+      if (data.prestation === 'Cupcakes' && data.parts) data.parts = data.parts + ' cupcakes';
       btn.disabled = true; btn.textContent = 'Envoi en cours…'; msg.hidden = true;
       fetch(ENDPOINT + '/devis', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
         .then(function (r) { return r.json().then(function (j) { return r.ok && j.ok; }); })

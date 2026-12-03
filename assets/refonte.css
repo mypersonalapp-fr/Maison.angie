@@ -137,3 +137,7 @@ footer a:hover{color:var(--accent)}
 .lb-n{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:#FDFCFB;color:#3B2F2A;font-size:30px;line-height:1;padding:0 0 4px;display:flex;align-items:center;justify-content:center;z-index:2}
 .lb-n.prev{left:10px}.lb-n.next{right:10px}
 .lb-c{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#FDFCFB;font-size:14px;font-weight:600;letter-spacing:.08em}
+
+.form label{overflow:hidden}
+.form input[type=date],.form input[type=number]{display:block;min-width:0;max-width:100%;-webkit-appearance:none;appearance:none;text-align:left}
+.form input[type=date]::-webkit-date-and-time-value{text-align:left}
