@@ -117,14 +117,13 @@
   $$('.sv-card .ph').forEach(function (ph) { ph.addEventListener('click', function () { openLb([$('img', ph)], 0); }); });
 
   /* Vidéo : son */
-  var sb = $('#soundBtn');
-  if (sb) {
+  $$('.soundBtn').forEach(function (sb) {
     var v = $('video', sb.parentNode);
     sb.addEventListener('click', function () {
       v.muted = !v.muted; if (!v.muted) { v.volume = 1; v.play && v.play(); }
       sb.textContent = v.muted ? 'Activer le son' : 'Couper le son'; sb.setAttribute('aria-pressed', v.muted ? 'false' : 'true');
     });
-  }
+  });
 
   /* Devis : envoi au service de réception de Maison Angie */
   var ENDPOINT = 'https://maison-angie-api.ashleymubama.workers.dev';
